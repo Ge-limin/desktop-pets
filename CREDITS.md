@@ -26,6 +26,6 @@ Original MIT texts, copyright notices and upstream NOTICE files are retained in 
 
 ## Publication boundary / 开源边界
 
-The repository publishes source code under its retained licenses, plus the three expressly permitted Nailong jacket sprites. `.local-media/`, `.local-config/`, `.local-evidence/` and `build/` are ignored and must not be uploaded. Use your own permitted assets; check both source and media permissions before any release. Publishing these sprites does not authorize a media-containing binary release.
+The repository publishes source code under its retained licenses, plus the three expressly permitted Nailong jacket sprites and a screenshot of the skin in use. `.local-media/`, `.local-config/`, `.local-evidence/` and `build/` are ignored and must not be uploaded. Use your own permitted assets; check both source and media permissions before any release. Publishing these sprites does not authorize a media-containing binary release.
 
-公开内容是源码、合法许可文件及三张已获准发布的奶龙羽绒服皮肤，不是本机有媒体的安装包。未完成作者/权限核验的其他素材不能因附上credit就公开。源码开源不代表可以分发含其他素材的安装包。
+公开内容包括源码、许可文件、三张获准发布的奶龙羽绒服皮肤图片和一张使用该皮肤的菜单截图。未完成作者/权限核验的其他素材不能因附上credit就公开。源码开源不代表可以分发含其他素材的安装包。
