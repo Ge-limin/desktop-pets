@@ -26,6 +26,6 @@ Original MIT texts, copyright notices and upstream NOTICE files are retained in 
 
 ## Publication boundary / 开源边界
 
-The repository publishes source code under its retained licenses, plus the three expressly permitted Nailong jacket sprites, a screenshot of the skin in use and a silent screen recording of Happy and Oiiai. `.local-media/`, `.local-config/`, `.local-evidence/` and `build/` are ignored and must not be uploaded. Use your own permitted assets; check both source and media permissions before any release. Publishing these sprites does not authorize a media-containing binary release.
+The [demos](README.md#demos) show the five apps in use with excerpts from their original audio. The source license excludes the recordings, portraits and animations. The [jacket skin notice](Licenses/Nailong-Jacket-Skin-Notice.txt) applies to the three Nailong sprites. Keep the original packs and built apps local.
 
-公开内容包括源码、许可文件、三张获准发布的奶龙羽绒服皮肤图片、菜单截图和 Happy 与 Oiiai 的无声演示动图。未完成作者/权限核验的其他素材不能因附上credit就公开。源码开源不代表可以分发含其他素材的安装包。
+[桌宠实录](README.zh-CN.md#桌宠实录)展示五个应用的运行画面和原声片段。录音、肖像和动画各自保留原有权利。三张奶龙皮肤图片的许可见[单独声明](Licenses/Nailong-Jacket-Skin-Notice.txt)。原始素材包和安装包仅保存在本机。

@@ -6,14 +6,33 @@ Five native macOS desktop-pet apps, one shared interaction model. Each app keeps
 
 ![Happy dances while Oiiai spins in two floating macOS pet windows](docs/cats.gif)
 
+**[Watch all 14 pets with sound · 1 min 06 sec](docs/demos/all.mp4)** · [Happy](docs/demos/happy-cat.mp4) · [Oiiai](docs/demos/oiiai-cat.mp4)
+
 ## Contents
 
+- [Demos](#demos)
 - [Interaction](#interaction)
 - [Apps](#apps)
 - [Build](#build)
 - [Repository layout](#repository-layout)
 - [License and credits](#license-and-credits)
 - [Local installation](#local-installation)
+
+## Demos
+
+Select a GIF to watch the clip with sound.
+
+| [ShaolanPet](docs/demos/shaolan.mp4) | [GoodThingPet](docs/demos/goodthing.mp4) | [SunPet](docs/demos/sun.mp4) | [NailongPet](docs/demos/nailong.mp4) |
+|:---:|:---:|:---:|:---:|
+| [![ShaolanPet](docs/demos/shaolan.gif)](docs/demos/shaolan.mp4) | [![GoodThingPet](docs/demos/goodthing.gif)](docs/demos/goodthing.mp4) | [![SunPet](docs/demos/sun.gif)](docs/demos/sun.mp4) | [![NailongPet](docs/demos/nailong.gif)](docs/demos/nailong.mp4) |
+
+| [Banana Cat](docs/demos/banana-cat.mp4) | [Giggling Cat](docs/demos/giggle-cat.mp4) | [Angry Cat](docs/demos/angry-cat.mp4) | [Bababoy](docs/demos/bababoy-cat.mp4) |
+|:---:|:---:|:---:|:---:|
+| [![Banana Cat](docs/demos/banana-cat.gif)](docs/demos/banana-cat.mp4) | [![Giggling Cat](docs/demos/giggle-cat.gif)](docs/demos/giggle-cat.mp4) | [![Angry Cat](docs/demos/angry-cat.gif)](docs/demos/angry-cat.mp4) | [![Bababoy](docs/demos/bababoy-cat.gif)](docs/demos/bababoy-cat.mp4) |
+
+| [Huh Cat](docs/demos/huh-cat.mp4) | [Confused Orange Cat](docs/demos/orange-question-cat.mp4) | [Questioning Cat](docs/demos/question-cat.mp4) | [Sad Cat](docs/demos/sad-cat.mp4) |
+|:---:|:---:|:---:|:---:|
+| [![Huh Cat](docs/demos/huh-cat.gif)](docs/demos/huh-cat.mp4) | [![Confused Orange Cat](docs/demos/orange-question-cat.gif)](docs/demos/orange-question-cat.mp4) | [![Questioning Cat](docs/demos/question-cat.gif)](docs/demos/question-cat.mp4) | [![Sad Cat](docs/demos/sad-cat.gif)](docs/demos/sad-cat.mp4) |
 
 ## Interaction
 
@@ -97,7 +116,7 @@ Source code is published under the [MIT license](LICENSE), with original upstrea
 
 Original SunPet, ShaolanPet and FengGe MIT notices are preserved. Dragon-frog is credited for the Nailong media and original toy; its unlicensed assets are **not relicensed**, and the old web spring port is absent from this source. Cat authors remain unresolved where the supplied pack lacks provenance.
 
-**Credit is not a redistribution license.** The [Nailong skin notice](Licenses/Nailong-Jacket-Skin-Notice.txt) covers the jacket sprites shown in the menu screenshot. The silent cat demo is separate from the MIT-licensed code. The repository does not publish local media packs or prebuilt applications. Do not upload other media, original download packs or local evidence without reviewing the applicable rights. The public-tree checker is a hygiene check, not legal clearance.
+**Credit is not a redistribution license.** The [Nailong skin notice](Licenses/Nailong-Jacket-Skin-Notice.txt) covers the jacket sprites shown in the menu screenshot. The MIT license covers the code only. The portraits, voices and cat clips in the demos retain their original rights. The repository does not publish local media packs or prebuilt applications. Do not upload other media, original download packs or local evidence without reviewing the applicable rights. The public-tree checker is a hygiene check, not legal clearance.
 
 ## Local installation
 

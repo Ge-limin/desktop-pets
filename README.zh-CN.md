@@ -6,14 +6,33 @@
 
 ![猫梗桌宠实录，左边的 Happy 跳舞，右边的 Oiiai 旋转](docs/cats.gif)
 
+**[观看全部 14 只桌宠的有声合集 · 1 分 06 秒](docs/demos/all.mp4)** · [Happy](docs/demos/happy-cat.mp4) · [Oiiai](docs/demos/oiiai-cat.mp4)
+
 ## 目录
 
+- [桌宠实录](#桌宠实录)
 - [操作](#操作)
 - [应用](#应用)
 - [构建](#构建)
 - [仓库结构](#仓库结构)
 - [开源与署名](#开源与署名)
 - [本机安装](#本机安装)
+
+## 桌宠实录
+
+点击动图播放有声视频。
+
+| [薄肌桌宠](docs/demos/shaolan.mp4) | [好事桌宠](docs/demos/goodthing.mp4) | [太对了](docs/demos/sun.mp4) | [奶龙桌宠](docs/demos/nailong.mp4) |
+|:---:|:---:|:---:|:---:|
+| [![薄肌桌宠](docs/demos/shaolan.gif)](docs/demos/shaolan.mp4) | [![好事桌宠](docs/demos/goodthing.gif)](docs/demos/goodthing.mp4) | [![太对了](docs/demos/sun.gif)](docs/demos/sun.mp4) | [![奶龙桌宠](docs/demos/nailong.gif)](docs/demos/nailong.mp4) |
+
+| [哭泣香蕉猫](docs/demos/banana-cat.mp4) | [捂嘴笑猫](docs/demos/giggle-cat.mp4) | [愤怒猫](docs/demos/angry-cat.mp4) | [Bababoy 小猫](docs/demos/bababoy-cat.mp4) |
+|:---:|:---:|:---:|:---:|
+| [![哭泣香蕉猫](docs/demos/banana-cat.gif)](docs/demos/banana-cat.mp4) | [![捂嘴笑猫](docs/demos/giggle-cat.gif)](docs/demos/giggle-cat.mp4) | [![愤怒猫](docs/demos/angry-cat.gif)](docs/demos/angry-cat.mp4) | [![Bababoy 小猫](docs/demos/bababoy-cat.gif)](docs/demos/bababoy-cat.mp4) |
+
+| [Huh 猫](docs/demos/huh-cat.mp4) | [橘白疑惑猫](docs/demos/orange-question-cat.mp4) | [质问猫](docs/demos/question-cat.mp4) | [委屈猫](docs/demos/sad-cat.mp4) |
+|:---:|:---:|:---:|:---:|
+| [![Huh 猫](docs/demos/huh-cat.gif)](docs/demos/huh-cat.mp4) | [![橘白疑惑猫](docs/demos/orange-question-cat.gif)](docs/demos/orange-question-cat.mp4) | [![质问猫](docs/demos/question-cat.gif)](docs/demos/question-cat.mp4) | [![委屈猫](docs/demos/sad-cat.gif)](docs/demos/sad-cat.mp4) |
 
 ## 操作
 
@@ -97,7 +116,7 @@ python3 scripts/check-public-tree.py
 
 SunPet、ShaolanPet、FengGe 的 MIT 声明原样保留。Dragon-frog 作为奶龙素材及原网页玩具来源获得署名；其未授权素材**没有被重新许可**，旧网页弹簧移植已从本源码中移除。素材包缺少出处的猫梗，原作者仍待核实。
 
-**署名不等于取得再分发许可。** 菜单截图中的奶龙羽绒服皮肤见[授权声明](Licenses/Nailong-Jacket-Skin-Notice.txt)。猫梗桌宠的无声演示动图不在源码的 MIT 许可范围内。本仓库不提供本机素材包或含这些素材的安装包。未经权限核验，不要上传其他素材、原始下载包或本机诊断记录。公开文件检查工具只能检查文件卫生，不能证明法律授权。
+**署名不等于取得再分发许可。** 菜单截图中的奶龙羽绒服皮肤见[授权声明](Licenses/Nailong-Jacket-Skin-Notice.txt)。演示中的肖像、录音和猫梗片段由原权利人保留权利，源码的 MIT 许可仅适用于代码。本仓库不提供本机素材包或含这些素材的安装包。未经权限核验，不要上传其他素材、原始下载包或本机诊断记录。公开文件检查工具只能检查文件卫生，不能证明法律授权。
 
 ## 本机安装
 
