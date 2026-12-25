@@ -1,6 +1,6 @@
 # Local media / 本机素材
 
-Code and media have separate permissions. See [credits](../CREDITS.md). The public clone contains only the three separately permitted [Nailong jacket sprites](../Apps/Nailong/Assets/JacketSkin/) and a [menu screenshot](nailong-menu.png). It contains **no other portraits, voice clips, cat videos, or packaged applications**.
+Code and media have separate permissions. See [credits](../CREDITS.md). The public clone contains only the three separately permitted [Nailong jacket sprites](../Apps/Nailong/Assets/JacketSkin/), a [menu screenshot](nailong-menu.png), and a [silent cat demo](cats.gif). It contains **no original cat videos, voice clips, human portraits, or packaged applications**.
 
 代码与素材权限分开。公开仓库仅包含三张获准发布的奶龙羽绒服皮肤，不包含其他真人照片、录音、猫视频或带媒体安装包；没有其余素材时构建会明确失败，不自动联网下载或生成冒充素材。
 
@@ -71,4 +71,4 @@ The preparation tool uses already installed FFmpeg/FFprobe and Pillow (offline b
 
 ## Release rule / 发布规则
 
-Before publishing, run `python3 scripts/check-public-tree.py`. The check allows only the three reviewed jacket PNGs and the menu screenshot as media and rejects other media/binary/archive files, private folders accidentally staged, and machine-specific paths. It cannot prove legal authorization. Do not upload `.local-media/`, `.local-config/`, `.local-evidence/`, `build/`, or the user's download pack. The published skin notice does not grant a license to redistribute other media or a prebuilt app.
+Before publishing, run `python3 scripts/check-public-tree.py`. The check allows only the three reviewed jacket PNGs, the menu screenshot and the silent cat demo as media and rejects other media/binary/archive files, private folders accidentally staged, and machine-specific paths. It cannot prove legal authorization. Do not upload `.local-media/`, `.local-config/`, `.local-evidence/`, `build/`, or the user's download pack. The published skin notice does not grant a license to redistribute other media or a prebuilt app.

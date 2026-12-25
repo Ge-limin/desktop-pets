@@ -4,7 +4,7 @@
 
 Five native macOS desktop-pet apps, one shared interaction model. Each app keeps its own entry point, identity and saved settings.
 
-![Two Nailong pets on macOS, one laughing and the other showing the six voice clips available on click](docs/nailong-menu.png)
+![Happy dances while Oiiai spins in two floating macOS pet windows](docs/cats.gif)
 
 ## Contents
 
@@ -24,6 +24,8 @@ Five native macOS desktop-pet apps, one shared interaction model. Each app keeps
 | Double click | Cats replay their current media; human pets and Nailong shuffle a voice clip. |
 | Drag | Move only, without triggering playback. |
 | Right click | Open settings: volume, mute, size, desktop scope, pet-specific options, recovery and close. |
+
+![Two Nailong pets on macOS, one laughing and the other showing the six voice clips available on click](docs/nailong-menu.png)
 
 Both buttons use the same shared native `NSMenu` presenter—no custom popup, painted rows or gray button blocks. Menus use native compact sizing. If a display is too short for the whole list, AppKit handles overflow; there is no imitation multicolumn menu.
 
@@ -95,7 +97,7 @@ Source code is published under the [MIT license](LICENSE), with original upstrea
 
 Original SunPet, ShaolanPet and FengGe MIT notices are preserved. Dragon-frog is credited for the Nailong media and original toy; its unlicensed assets are **not relicensed**, and the old web spring port is absent from this source. Cat authors remain unresolved where the supplied pack lacks provenance.
 
-**Credit is not a redistribution license.** The only published images are the three Nailong jacket sprites and the screenshot above; see [their notice](Licenses/Nailong-Jacket-Skin-Notice.txt). The repository does not publish local media packs or prebuilt applications. Do not upload other media, original download packs or local evidence without reviewing the applicable rights. The public-tree checker is a hygiene check, not legal clearance.
+**Credit is not a redistribution license.** The [Nailong skin notice](Licenses/Nailong-Jacket-Skin-Notice.txt) covers the jacket sprites shown in the menu screenshot. The silent cat demo is separate from the MIT-licensed code. The repository does not publish local media packs or prebuilt applications. Do not upload other media, original download packs or local evidence without reviewing the applicable rights. The public-tree checker is a hygiene check, not legal clearance.
 
 ## Local installation
 
