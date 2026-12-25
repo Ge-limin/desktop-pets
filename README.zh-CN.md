@@ -4,14 +4,35 @@
 
 五个原生 macOS 桌宠，共用一套交互。每个应用保留自己的入口、身份和已保存的设置。
 
+![猫梗桌宠实录，左边的 Happy 跳舞，右边的 Oiiai 旋转](docs/cats.gif)
+
+**[观看全部 14 只桌宠的有声合集 · 1 分 06 秒](docs/demos/all.mp4)** · [Happy](docs/demos/happy-cat.mp4) · [Oiiai](docs/demos/oiiai-cat.mp4)
+
 ## 目录
 
+- [桌宠实录](#桌宠实录)
 - [操作](#操作)
 - [应用](#应用)
 - [构建](#构建)
 - [仓库结构](#仓库结构)
 - [开源与署名](#开源与署名)
 - [本机安装](#本机安装)
+
+## 桌宠实录
+
+点击动图播放有声视频。
+
+| [薄肌桌宠](docs/demos/shaolan.mp4) | [好事桌宠](docs/demos/goodthing.mp4) | [太对了](docs/demos/sun.mp4) | [奶龙桌宠](docs/demos/nailong.mp4) |
+|:---:|:---:|:---:|:---:|
+| [![薄肌桌宠](docs/demos/shaolan.gif)](docs/demos/shaolan.mp4) | [![好事桌宠](docs/demos/goodthing.gif)](docs/demos/goodthing.mp4) | [![太对了](docs/demos/sun.gif)](docs/demos/sun.mp4) | [![奶龙桌宠](docs/demos/nailong.gif)](docs/demos/nailong.mp4) |
+
+| [哭泣香蕉猫](docs/demos/banana-cat.mp4) | [捂嘴笑猫](docs/demos/giggle-cat.mp4) | [愤怒猫](docs/demos/angry-cat.mp4) | [Bababoy 小猫](docs/demos/bababoy-cat.mp4) |
+|:---:|:---:|:---:|:---:|
+| [![哭泣香蕉猫](docs/demos/banana-cat.gif)](docs/demos/banana-cat.mp4) | [![捂嘴笑猫](docs/demos/giggle-cat.gif)](docs/demos/giggle-cat.mp4) | [![愤怒猫](docs/demos/angry-cat.gif)](docs/demos/angry-cat.mp4) | [![Bababoy 小猫](docs/demos/bababoy-cat.gif)](docs/demos/bababoy-cat.mp4) |
+
+| [Huh 猫](docs/demos/huh-cat.mp4) | [橘白疑惑猫](docs/demos/orange-question-cat.mp4) | [质问猫](docs/demos/question-cat.mp4) | [委屈猫](docs/demos/sad-cat.mp4) |
+|:---:|:---:|:---:|:---:|
+| [![Huh 猫](docs/demos/huh-cat.gif)](docs/demos/huh-cat.mp4) | [![橘白疑惑猫](docs/demos/orange-question-cat.gif)](docs/demos/orange-question-cat.mp4) | [![质问猫](docs/demos/question-cat.gif)](docs/demos/question-cat.mp4) | [![委屈猫](docs/demos/sad-cat.gif)](docs/demos/sad-cat.mp4) |
 
 ## 操作
 
@@ -22,6 +43,8 @@
 | 双击 | 猫播放当前角色的素材；真人桌宠和奶龙随机播放一段语音。 |
 | 拖动 | 只移动，不触发播放。 |
 | 右键 | 打开设置：音量、静音、大小、显示范围、角色选项、恢复位置和关闭。 |
+
+![两只奶龙桌宠，一只正在大笑，另一只旁边是单击后可以选择六段语音的 macOS 菜单](docs/nailong-menu.png)
 
 左右键共用同一个原生 `NSMenu` 入口，不再自绘面板、菜单行或灰色按钮块。菜单采用系统紧凑尺寸；屏幕确实放不下全部条目时，由 AppKit 处理溢出，不伪造多列系统菜单。
 
@@ -55,7 +78,7 @@
 
 需要 **Apple Silicon、macOS 14或更新版本，以及 Xcode Command Line Tools**。运行时代码使用 Swift、AppKit 和 AVFoundation；SunPet 还保留了原有的 IOKit／Network 机身摇晃辅助模块。不需要额外的包管理器运行时框架。
 
-先将有权使用的素材放入被 Git 忽略的 `.local-media/`，具体见[素材说明](docs/MEDIA.md)。**公开仓库只额外包含获准发布的奶龙羽绒服皮肤三张图，不包含其他必需素材；缺少所需资源时仍无法构建。** 奶龙构建时会用公开皮肤覆盖本机旧图片，仍需要原有六段音效。构建会明确报错，不会自动下载或生成替代素材。
+先将有权使用的素材放入被 Git 忽略的 `.local-media/`，具体见[素材说明](docs/MEDIA.md)。**公开仓库中的运行素材只有三张奶龙羽绒服皮肤图片。构建各应用还需要补齐本机素材。** 奶龙构建时会用公开皮肤覆盖本机旧图片，仍需要原有六段音效。构建会明确报错，不会自动下载或生成替代素材。
 
 ```sh
 ./build.sh cats       # 也可选 sun / shaolan / goodthing / nailong
@@ -93,7 +116,7 @@ python3 scripts/check-public-tree.py
 
 SunPet、ShaolanPet、FengGe 的 MIT 声明原样保留。Dragon-frog 作为奶龙素材及原网页玩具来源获得署名；其未授权素材**没有被重新许可**，旧网页弹簧移植已从本源码中移除。素材包缺少出处的猫梗，原作者仍待核实。
 
-**署名不等于取得再分发许可。** 三张获准发布的奶龙羽绒服皮肤是唯一公开媒体例外，权限见[单独声明](Licenses/Nailong-Jacket-Skin-Notice.txt)。本仓库不提供本机素材包或含这些素材的安装包。未经权限核验，不要上传其他素材、原始下载包或本机诊断记录。公开文件检查工具只能检查文件卫生，不能证明法律授权。
+**署名不等于取得再分发许可。** 菜单截图中的奶龙羽绒服皮肤见[授权声明](Licenses/Nailong-Jacket-Skin-Notice.txt)。演示中的肖像、录音和猫梗片段由原权利人保留权利，源码的 MIT 许可仅适用于代码。本仓库不提供本机素材包或含这些素材的安装包。未经权限核验，不要上传其他素材、原始下载包或本机诊断记录。公开文件检查工具只能检查文件卫生，不能证明法律授权。
 
 ## 本机安装
 

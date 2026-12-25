@@ -4,14 +4,35 @@
 
 Five native macOS desktop-pet apps, one shared interaction model. Each app keeps its own entry point, identity and saved settings.
 
+![Happy dances while Oiiai spins in two floating macOS pet windows](docs/cats.gif)
+
+**[Watch all 14 pets with sound · 1 min 06 sec](docs/demos/all.mp4)** · [Happy](docs/demos/happy-cat.mp4) · [Oiiai](docs/demos/oiiai-cat.mp4)
+
 ## Contents
 
+- [Demos](#demos)
 - [Interaction](#interaction)
 - [Apps](#apps)
 - [Build](#build)
 - [Repository layout](#repository-layout)
 - [License and credits](#license-and-credits)
 - [Local installation](#local-installation)
+
+## Demos
+
+Select a GIF to watch the clip with sound.
+
+| [ShaolanPet](docs/demos/shaolan.mp4) | [GoodThingPet](docs/demos/goodthing.mp4) | [SunPet](docs/demos/sun.mp4) | [NailongPet](docs/demos/nailong.mp4) |
+|:---:|:---:|:---:|:---:|
+| [![ShaolanPet](docs/demos/shaolan.gif)](docs/demos/shaolan.mp4) | [![GoodThingPet](docs/demos/goodthing.gif)](docs/demos/goodthing.mp4) | [![SunPet](docs/demos/sun.gif)](docs/demos/sun.mp4) | [![NailongPet](docs/demos/nailong.gif)](docs/demos/nailong.mp4) |
+
+| [Banana Cat](docs/demos/banana-cat.mp4) | [Giggling Cat](docs/demos/giggle-cat.mp4) | [Angry Cat](docs/demos/angry-cat.mp4) | [Bababoy](docs/demos/bababoy-cat.mp4) |
+|:---:|:---:|:---:|:---:|
+| [![Banana Cat](docs/demos/banana-cat.gif)](docs/demos/banana-cat.mp4) | [![Giggling Cat](docs/demos/giggle-cat.gif)](docs/demos/giggle-cat.mp4) | [![Angry Cat](docs/demos/angry-cat.gif)](docs/demos/angry-cat.mp4) | [![Bababoy](docs/demos/bababoy-cat.gif)](docs/demos/bababoy-cat.mp4) |
+
+| [Huh Cat](docs/demos/huh-cat.mp4) | [Confused Orange Cat](docs/demos/orange-question-cat.mp4) | [Questioning Cat](docs/demos/question-cat.mp4) | [Sad Cat](docs/demos/sad-cat.mp4) |
+|:---:|:---:|:---:|:---:|
+| [![Huh Cat](docs/demos/huh-cat.gif)](docs/demos/huh-cat.mp4) | [![Confused Orange Cat](docs/demos/orange-question-cat.gif)](docs/demos/orange-question-cat.mp4) | [![Questioning Cat](docs/demos/question-cat.gif)](docs/demos/question-cat.mp4) | [![Sad Cat](docs/demos/sad-cat.gif)](docs/demos/sad-cat.mp4) |
 
 ## Interaction
 
@@ -22,6 +43,8 @@ Five native macOS desktop-pet apps, one shared interaction model. Each app keeps
 | Double click | Cats replay their current media; human pets and Nailong shuffle a voice clip. |
 | Drag | Move only, without triggering playback. |
 | Right click | Open settings: volume, mute, size, desktop scope, pet-specific options, recovery and close. |
+
+![Two Nailong pets on macOS, one laughing and the other showing the six voice clips available on click](docs/nailong-menu.png)
 
 Both buttons use the same shared native `NSMenu` presenter—no custom popup, painted rows or gray button blocks. Menus use native compact sizing. If a display is too short for the whole list, AppKit handles overflow; there is no imitation multicolumn menu.
 
@@ -55,7 +78,7 @@ Playback metadata labels are not displayed below cats; genuine playback errors r
 
 Requires **Apple Silicon, macOS 14 or later, and Xcode Command Line Tools**. Runtime code uses Swift, AppKit and AVFoundation; SunPet also retains its IOKit/Network motion helper. No additional package-manager runtime framework is required.
 
-Supply permitted media under the ignored `.local-media/` directory first; see [the media guide](docs/MEDIA.md). **A public clone contains only the separately permitted Nailong jacket sprites, not the other required media, and cannot build without those assets.** Missing media causes an explicit failure, not an automatic download or generated substitute. The Nailong build overlays its three published jacket sprites on the local media; the original six sounds are still required.
+Supply permitted media under the ignored `.local-media/` directory first; see [the media guide](docs/MEDIA.md). **The only runtime assets in a public clone are the Nailong jacket sprites. Each app needs additional local media to build.** Missing media causes an explicit failure, not an automatic download or generated substitute. The Nailong build overlays its three published jacket sprites on the local media; the original six sounds are still required.
 
 ```sh
 ./build.sh cats       # or sun / shaolan / goodthing / nailong
@@ -93,7 +116,7 @@ Source code is published under the [MIT license](LICENSE), with original upstrea
 
 Original SunPet, ShaolanPet and FengGe MIT notices are preserved. Dragon-frog is credited for the Nailong media and original toy; its unlicensed assets are **not relicensed**, and the old web spring port is absent from this source. Cat authors remain unresolved where the supplied pack lacks provenance.
 
-**Credit is not a redistribution license.** The three permitted Nailong jacket sprites are the only published media exception; see [their notice](Licenses/Nailong-Jacket-Skin-Notice.txt). The repository does not publish local media packs or prebuilt applications. Do not upload other media, original download packs or local evidence without reviewing the applicable rights. The public-tree checker is a hygiene check, not legal clearance.
+**Credit is not a redistribution license.** The [Nailong skin notice](Licenses/Nailong-Jacket-Skin-Notice.txt) covers the jacket sprites shown in the menu screenshot. The MIT license covers the code only. The portraits, voices and cat clips in the demos retain their original rights. The repository does not publish local media packs or prebuilt applications. Do not upload other media, original download packs or local evidence without reviewing the applicable rights. The public-tree checker is a hygiene check, not legal clearance.
 
 ## Local installation
 

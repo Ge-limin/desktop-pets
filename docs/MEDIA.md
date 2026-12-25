@@ -1,8 +1,8 @@
 # Local media / 本机素材
 
-Code and media have separate permissions. See [credits](../CREDITS.md). The public clone contains only the three separately permitted [Nailong jacket sprites](../Apps/Nailong/Assets/JacketSkin/) as media; it contains **no other portraits, voice clips, cat videos, or packaged applications**.
+Code and media have separate permissions. See [credits](../CREDITS.md). The [Nailong jacket sprites](../Apps/Nailong/Assets/JacketSkin/) are the only bundled runtime assets. The [README demos](../README.md#demos) are screen recordings with excerpts from the pets’ audio tracks. The original media packs and built apps stay local.
 
-代码与素材权限分开。公开仓库仅包含三张获准发布的奶龙羽绒服皮肤，不包含其他真人照片、录音、猫视频或带媒体安装包；没有其余素材时构建会明确失败，不自动联网下载或生成冒充素材。
+仓库随附的运行素材只有三张奶龙羽绒服皮肤图片。[桌宠实录](../README.zh-CN.md#桌宠实录)展示应用画面和对应的原声片段。构建应用仍需在本机准备素材包。
 
 ## Layout / 布局
 
@@ -71,4 +71,4 @@ The preparation tool uses already installed FFmpeg/FFprobe and Pillow (offline b
 
 ## Release rule / 发布规则
 
-Before publishing, run `python3 scripts/check-public-tree.py`. The check allows only the three reviewed jacket PNGs as media and rejects other media/binary/archive files, private folders accidentally staged, and machine-specific paths. It cannot prove legal authorization. Do not upload `.local-media/`, `.local-config/`, `.local-evidence/`, `build/`, or the user's download pack. The published skin notice does not grant a license to redistribute other media or a prebuilt app.
+Before publishing, run `python3 scripts/check-public-tree.py`. The check allows only the three jacket PNGs and the specific README images and videos listed in the script as media and rejects other media/binary/archive files, private folders accidentally staged, and machine-specific paths. It cannot prove legal authorization. Do not upload `.local-media/`, `.local-config/`, `.local-evidence/`, `build/`, or the user's download pack. The published skin notice does not grant a license to redistribute other media or a prebuilt app.
